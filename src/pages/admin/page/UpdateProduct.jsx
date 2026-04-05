@@ -17,7 +17,7 @@ function UpdateProduct() {
                             onChange={(e) => setProducts({ ...products, title: e.target.value })}
                             name='title'
                             className=' bg-gray-600 mb-4 px-2 py-2 w-full lg:w-[20em] rounded-lg text-white placeholder:text-gray-200 outline-none'
-                            placeholder='Product title'
+                            placeholder='Book title'
                         />
                     </div>
                     <div>
@@ -26,7 +26,7 @@ function UpdateProduct() {
                             onChange={(e) => setProducts({ ...products, price: e.target.value })}
                             name='price'
                             className=' bg-gray-600 mb-4 px-2 py-2 w-full lg:w-[20em] rounded-lg text-white placeholder:text-gray-200 outline-none'
-                            placeholder='Product price'
+                            placeholder='Book price'
                         />
                     </div>
                     <div>
@@ -35,7 +35,7 @@ function UpdateProduct() {
                             onChange={(e) => setProducts({ ...products, imageUrl: e.target.value })}
                             name='imageurl'
                             className=' bg-gray-600 mb-4 px-2 py-2 w-full lg:w-[20em] rounded-lg text-white placeholder:text-gray-200 outline-none'
-                            placeholder='Product imageUrl'
+                            placeholder='Book imageUrl'
                         />
                     </div>
                     <div>
@@ -44,7 +44,7 @@ function UpdateProduct() {
                             onChange={(e) => setProducts({ ...products, category: e.target.value })}
                             name='category'
                             className=' bg-gray-600 mb-4 px-2 py-2 w-full lg:w-[20em] rounded-lg text-white placeholder:text-gray-200 outline-none'
-                            placeholder='Product category'
+                            placeholder='Author'
                         />
                     </div>
                     <div>
@@ -52,7 +52,7 @@ function UpdateProduct() {
                          value={products.description}
                          onChange={(e) => setProducts({ ...products, description: e.target.value })}
                             className=' bg-gray-600 mb-4 px-2 py-2 w-full lg:w-[20em] rounded-lg text-white placeholder:text-gray-200 outline-none'
-                            placeholder='Product desc'>
+                            placeholder='Book desc'>
 
                         </textarea>
                     </div>

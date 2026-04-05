@@ -16,7 +16,7 @@ function Track() {
                                 </svg>
 
                                 <h2 className="title-font font-medium text-lg text-gray-900" style={{ color: mode === 'dark' ? 'white' : '' }}>Premium Quality</h2>
-                                <p className="leading-relaxed">Our Products are of Premium Quality.
+                                <p className="leading-relaxed">Our Books are of Premium Quality.
                                 </p>
                             </div>
                         </div>
@@ -27,7 +27,7 @@ function Track() {
                                 </svg>
 
                                 <h2 className="title-font font-medium text-lg text-gray-900" style={{ color: mode === 'dark' ? 'white' : '' }}>Authentic Product</h2>
-                                <p className="leading-relaxed">Our products are 100% Orginal & Authentic Product.
+                                <p className="leading-relaxed">Our Books are 100% Orginal & Authentic Product.
                                 </p>
                             </div>
                         </div>
@@ -39,7 +39,7 @@ function Track() {
                                 </svg>
 
                                 <h2 className="title-font font-medium text-lg text-gray-900" style={{ color: mode === 'dark' ? 'white' : '' }}>Official Reseller</h2>
-                                <p className="leading-relaxed">We are Apple Official resellers.
+                                <p className="leading-relaxed">We are Official resellers.
                                 </p>
                             </div>
                         </div>
